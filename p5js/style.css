@@ -9,7 +9,6 @@ font-style: normal;
 
 canvas {
   display: block;
-  pointer-events:none;
 }
 
 iframe{
@@ -17,4 +16,11 @@ iframe{
   height:100vh;
   position:relative;
   z-index:-1;
+}
+
+button{
+  position:fixed;
+  top:100px;
+  left:100px;
+  z-index:0;
 }

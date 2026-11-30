@@ -5,13 +5,13 @@ let video;
 
 
 async function setup() {
-  createCanvas(windowWidth, windowHeight);
+  createCanvas(0, 0);
   // Help blind or low-vision users understand your sketch
   describe("A 400 by 400 pixel gray canvas.");
 
-  video = await createDiv('<iframe src="https://www.youtube.com/embed/aKtkvrf9wk4?si=Q16sPTr6eHKlJOJn&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>');
+  // video = await createDiv('<iframe src="https://www.youtube.com/embed/aKtkvrf9wk4?si=Q16sPTr6eHKlJOJn&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>');
 
-    video.position(0,0);
+  //   video.position(0,windowHeight);
 }
 
 function draw() {
@@ -38,9 +38,6 @@ if ((mouseX>((windowWidth/2)-(windowWidth/8))) && (mouseX<((windowWidth/2)+(wind
   
 }
 
+$(".screenshot").click(
 
-function gotData(data){
-
-  print(data);
-  print('hello world');
-}
+)
