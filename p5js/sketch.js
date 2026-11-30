@@ -2,8 +2,7 @@
 // p5.js feed screen save to computer. 
 
 let video;
-// let flower
-let d;
+
 
 
 async function setup() {
@@ -11,19 +10,14 @@ async function setup() {
   // Help blind or low-vision users understand your sketch
   describe("A 400 by 400 pixel gray canvas.");
 
-  // video=createCapture(video);
-
-  // flower= await loadJSON("flower.json");
-
-  d= await loadJSON("http://api.open-notify.org/astros.json");
-  
+  video = await createElement("iframe");
 }
 
 function draw() {
   background(220);
 
   // feed from camera duh
-
+image('video', 10,10);
 
   rectMode(CENTER);
   rect(windowWidth/2, 9*(windowHeight/10), (windowWidth/4),(windowHeight/13));
