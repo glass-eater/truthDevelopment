@@ -8,3 +8,9 @@ $(".translatePls").click(
         // $("strong").addClass(".translate")
     }
 );
+
+$(".ellipse").click(
+    function(){
+$()
+    }
+);
