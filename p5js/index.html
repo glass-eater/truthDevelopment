@@ -21,9 +21,34 @@
     <!-- <iframe src="https://www.youtube.com/embed/W8_PU7Dsn9Q?si=dotHthdrrjd7ubaB&amp&autoplay=1&mute=1&controls=0&rel=0&disablekb=1";
    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
     <div class="screenshotContainer">
-    <button class="screenshot">screenshot</button>
+    <button onclick="capture()">screenshot</button>
     </div>
 
+    <script src="../assets/jquery-4.0.0.min.js"></script>
+<script src="../assets/jquery-ui.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="sketch.js"></script>
+    <script>// Source - https://stackoverflow.com/a/52068328
+// Posted by Jack Bashford
+// Retrieved 2026-12-01, License - CC BY-SA 4.0
+
+function capture() {      
+          let target= $('.screenshotContainer')[0];
+
+          html2canvas(target,{
+            useCORS: true
+          }).then(function(canvas) {
+            let imgData = canvas.toDataURL("image/png");
+            let $downloadLink = $('<a>')
+              .attr('href', imgData)
+              .attr('download', 'screenshot.png');
+
+              $('body').append($downloadLink);
+              $downloadLink[0].click();
+              $downloadLink.remove();
+})
+        
+        };             
+</script>
   </body>
 </html>

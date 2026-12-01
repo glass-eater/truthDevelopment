@@ -9,7 +9,7 @@ async function setup() {
   // Help blind or low-vision users understand your sketch
   describe("A 400 by 400 pixel gray canvas.");
 
-  video = await createDiv('<iframe src="https://www.youtube.com/embed/W8_PU7Dsn9Q?si=dotHthdrrjd7ubaB&amp&autoplay=1&mute=1&controls=0&rel=0&disablekb=1"; title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>');
+  video = await createDiv('<iframe src="https://www.youtube.com/embed/W0yIHtjaK8E?si=Wgvih0IQ3A2b9kGW&amp;autoplay=1&mute=1&controls=0&rel=0&disablekb=1"; title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>');
 
     video.position(0,0);
 }
@@ -30,14 +30,11 @@ function draw() {
     
 }
 
-function mouseClicked(){
+// function mouseClicked(){
 
-if ((mouseX>((windowWidth/2)-(windowWidth/8))) && (mouseX<((windowWidth/2)+(windowWidth/8))) && (mouseY>((9*(windowHeight/10))-(windowHeight/26))) &&(mouseY<(9*(windowHeight/10))+(windowHeight/26))){
-    saveCanvas('confessionCapture', 'jpg');
-}
+// if ((mouseX>((windowWidth/2)-(windowWidth/8))) && (mouseX<((windowWidth/2)+(windowWidth/8))) && (mouseY>((9*(windowHeight/10))-(windowHeight/26))) &&(mouseY<(9*(windowHeight/10))+(windowHeight/26))){
+//     saveCanvas('confessionCapture', 'jpg');
+// }
   
-}
+// }
 
-$(".screenshot").click(
-
-)
