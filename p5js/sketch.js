@@ -11,7 +11,7 @@ async function setup() {
 
   // video = await createDiv('<iframe src="https://www.youtube.com/embed/W0yIHtjaK8E?si=Wgvih0IQ3A2b9kGW&amp;autoplay=1&mute=1&controls=0&rel=0&disablekb=1"; title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>');
 
-    video.position(0,0);
+    // video.position(0,0);
 }
 
 function draw() {
