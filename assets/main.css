@@ -164,6 +164,9 @@ background-image:url("handBack.png");
     line-height:1.5;
 }
 
+.columnHeader{
+    background:rgb(2, 142, 42);
+}
 
 .pageNumber{
     justify-content:center;
