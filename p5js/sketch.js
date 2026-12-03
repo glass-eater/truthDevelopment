@@ -1,7 +1,7 @@
 // camera connection to cpx to server to p5.js on website
 // p5.js feed screen save to computer. 
 
-let video;
+// let video;
 
 
 async function setup() {

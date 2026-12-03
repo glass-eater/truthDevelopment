@@ -14,3 +14,13 @@ $(".ellipse").click(
 $()
     }
 );
+
+
+function revealTao() {
+    let x = document.getElementById('#truth');
+    if (x.innerHTML == "truth"){
+        x.innerHTML = "tao";
+    } else {
+        x.innerHTML = "truth";
+    }
+}
