@@ -233,7 +233,7 @@ font-style: normal;
 }
 
 .chapterBorder{
-    height:fit-content;
+    height:100%;
     width:fit-content;
 }
 
